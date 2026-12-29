@@ -18,3 +18,11 @@ Requires Xcode command line tools and Qt 6.12.1 at `~/Qt/6.12.1/macos`. Edit `QT
 
 The first time the app sends a command, macOS 15+ asks whether it may access the local network. Click Allow,
 or the camera will never receive packets. To change your answer later: System Settings → Privacy & Security → Local Network.
+
+This is what the tool bar looks like in use:
+
+<img width="1055" height="51" alt="toolbar" src="https://github.com/user-attachments/assets/4d489301-92ea-49d8-a5f6-e07623a93460" />
+
+This is the settings page:
+
+<img width="535" height="734" alt="settings" src="https://github.com/user-attachments/assets/4a734e46-9b61-4e78-90ed-38b317a2203f" />
